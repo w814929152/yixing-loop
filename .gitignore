@@ -1,0 +1,17 @@
+# 依赖与构建产物
+node_modules/
+dist/
+
+# 打包与临时文件
+*.zip
+*.log
+vitest-*.txt
+
+# 美术原稿（运行时美术已全部内联在 src/assets/aiSprites.ts）
+art-source/
+
+# 本地协作/编辑器临时目录
+.codex/
+.vscode/
+.DS_Store
+Thumbs.db

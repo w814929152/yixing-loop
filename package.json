@@ -1,0 +1,26 @@
+{
+  "name": "yixing-loop",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "《遗星回路》— 赛博废土俯视角动作肉鸽网页 Demo",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5173",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "offline": "node scripts/build-offline.mjs",
+    "test": "vitest run",
+    "smoke": "node scripts/smoke.mjs",
+    "e2e": "node scripts/e2e-flow.mjs",
+    "e2e:mech": "node scripts/e2e-mech.mjs",
+    "bot": "vite-node scripts/bot-run.ts",
+    "verify": "npm run typecheck && npm test && npm run offline && npm run smoke && npm run e2e"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1",
+    "typescript": "~5.6.3",
+    "vite": "^5.4.11",
+    "vitest": "^2.1.8"
+  }
+}
